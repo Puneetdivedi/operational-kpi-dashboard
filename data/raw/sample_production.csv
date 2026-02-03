@@ -1,0 +1,21 @@
+﻿date,plant,line,shift,product,planned_minutes,runtime_minutes,downtime_minutes,units_produced,good_units,scrap_units,ideal_cycle_time_sec,orders,orders_on_time
+2026-01-22,Plant A,Line 1,A,Widget-A,480,440,40,820,802,18,28,45,42
+2026-01-22,Plant A,Line 2,B,Widget-A,480,410,70,760,730,30,30,44,39
+2026-01-22,Plant B,Line 1,A,Widget-B,480,430,50,800,775,25,27,46,44
+2026-01-22,Plant B,Line 2,B,Widget-B,480,400,80,740,705,35,31,43,38
+2026-01-23,Plant A,Line 1,A,Widget-A,480,450,30,840,820,20,28,47,44
+2026-01-23,Plant A,Line 2,B,Widget-A,480,405,75,745,715,30,30,42,37
+2026-01-23,Plant B,Line 1,A,Widget-B,480,420,60,790,760,30,27,45,42
+2026-01-23,Plant B,Line 2,B,Widget-B,480,395,85,730,695,35,31,41,36
+2026-01-24,Plant A,Line 1,A,Widget-A,480,435,45,810,792,18,28,46,43
+2026-01-24,Plant A,Line 2,B,Widget-A,480,415,65,770,740,30,30,45,40
+2026-01-24,Plant B,Line 1,A,Widget-B,480,440,40,815,790,25,27,48,46
+2026-01-24,Plant B,Line 2,B,Widget-B,480,405,75,750,715,35,31,42,39
+2026-01-25,Plant A,Line 1,A,Widget-A,480,425,55,800,780,20,28,44,40
+2026-01-25,Plant A,Line 2,B,Widget-A,480,400,80,735,700,35,30,43,37
+2026-01-25,Plant B,Line 1,A,Widget-B,480,435,45,805,780,25,27,47,44
+2026-01-25,Plant B,Line 2,B,Widget-B,480,390,90,720,685,35,31,40,34
+2026-01-26,Plant A,Line 1,A,Widget-A,480,455,25,850,830,20,28,50,48
+2026-01-26,Plant A,Line 2,B,Widget-A,480,420,60,780,750,30,30,46,42
+2026-01-26,Plant B,Line 1,A,Widget-B,480,445,35,820,795,25,27,49,46
+2026-01-26,Plant B,Line 2,B,Widget-B,480,410,70,760,725,35,31,44,40

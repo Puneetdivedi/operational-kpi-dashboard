@@ -1,0 +1,8 @@
+﻿oee: 0.85
+availability: 0.9
+performance: 0.95
+quality: 0.98
+scrap_rate: 0.02
+downtime_pct: 0.05
+on_time_delivery: 0.95
+throughput_per_hour: 75
